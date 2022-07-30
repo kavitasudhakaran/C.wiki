@@ -15,3 +15,5 @@ Use cases
 
 ## Preemptive scheduling
 Task states - Waiting, Ready to run, running, blocked
+* time-slicing scheduler (also known as time-driven multitasking executive or TDME)
+ bn 
